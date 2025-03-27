@@ -4,7 +4,7 @@
 [部分笔记]()   
 2.加入了ChaMd5安全团队样本分析组，写了篇样本分析报告   
 [Kaiji恶意样本分析](https://mp.weixin.qq.com/s/_nedGv3DdrZ4iBDIazdVkA)    
-3.[恶意软件研究之Linux持久化检测]https://mp.weixin.qq.com/s/c9Jo_iNUTRaadRds31-hog   
+3.[恶意软件研究之Linux持久化检测](https://mp.weixin.qq.com/s/c9Jo_iNUTRaadRds31-hog)   
 
 # 个人常用&喜欢的一些GitHub项目或者博客
 ## Malware Analysis Series
