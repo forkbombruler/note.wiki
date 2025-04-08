@@ -9,7 +9,7 @@
 
 # 个人常用&喜欢的一些GitHub项目或者博客
 ## Malware Analysis Series
-裂墙推荐 [Exploit Reversing – A blog about malware analysis, reverse engineering, programming and Windows internals.](https://exploitreversing.com/)   
+[Exploit Reversing – A blog about malware analysis, reverse engineering, programming and Windows internals.](https://exploitreversing.com/)   
 [GitHub - Neo23x0/Loki: Loki - Simple IOC and YARA Scanner](https://github.com/Neo23x0/Loki)   
 [GitHub - hasherezade/hollows\_hunter: Scans all running processes. Recognizes and dumps a variety of potentially malicious implants (replaced/implanted PEs, shellcodes, hooks, in-memory patches).](https://github.com/hasherezade/hollows_hunter)   
 应急响应优秀报告案例 [The DFIR Report](https://thedfirreport.com/)   
