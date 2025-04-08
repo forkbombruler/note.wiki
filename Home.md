@@ -52,4 +52,4 @@
 [Mobile App Security Test | ImmuniWeb](https://www.immuniweb.com/mobile/)   
 [Mobile Security Framework - MobSF](https://mobsf.live/)   
 
-## 其他渗透测试相关待补充，更新中
+## 其他待补充，不定期更新
