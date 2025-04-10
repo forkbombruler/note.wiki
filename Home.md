@@ -1,9 +1,10 @@
 # 最近在做的事情
 
-1.花两个月时间，考个安全证书，按理说应该备考OSCP。但是目前只想搞点新鲜玩意，CISSP，后面再考虑OSCP、OSED。  [学习记录](https://mp.weixin.qq.com/s/aUrJ_itbj17xRsjA_6YMvQ)   
+1.花两个月时间，考个安全证书，按理说应该备考OSCP。但是目前只想搞点新鲜玩意，如CISSP，后面再考虑OSCP、OSED。  [学习记录](https://mp.weixin.qq.com/s/aUrJ_itbj17xRsjA_6YMvQ)    
 2.加入了ChaMd5安全团队样本分析组，写了篇样本分析报告。   [Kaiji恶意样本分析](https://mp.weixin.qq.com/s/_nedGv3DdrZ4iBDIazdVkA)
     
-3.[恶意软件研究之Linux持久化检测](https://mp.weixin.qq.com/s/c9Jo_iNUTRaadRds31-hog)   
+3.[恶意软件研究之Linux持久化检测](https://mp.weixin.qq.com/s/c9Jo_iNUTRaadRds31-hog)  
+4.[在 Windows 环境中寻找提权行为](https://mp.weixin.qq.com/s/vyDj0Zfxq5vgBCOscSyXkQ)  
 
 # 个人常用&喜欢的一些GitHub项目或者博客
 ## Malware Analysis Series
