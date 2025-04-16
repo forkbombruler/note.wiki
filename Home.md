@@ -23,6 +23,7 @@
 
 ## Malware traffic analysis
 [Malware-Traffic-Analysis.net](https://malware-traffic-analysis.net/)   
+[awesome-suricata](https://github.com/satta/awesome-suricata)  
 [GitHub - brimdata/brim: Desktop application to efficiently search and analyze super-structured data. Powered by Zed.](https://github.com/brimdata/brim)   
 [GitHub - activecm/rita: Real Intelligence Threat Analytics (RITA) is a framework for detecting command and control communication through network traffic analysis.](https://github.com/activecm/rita)   
 [The Wireshark Wiki](https://wiki.wireshark.org/SampleCaptures)   
