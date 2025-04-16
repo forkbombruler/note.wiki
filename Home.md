@@ -7,8 +7,9 @@
 4.[在 Windows 环境中寻找提权行为](https://mp.weixin.qq.com/s/vyDj0Zfxq5vgBCOscSyXkQ)  
 
 ## 转载   
-[CobaltStrike 流量分析与入侵检测](https://www.ddosi.org/cobaltstrike/)   
-
+[CobaltStrike 流量分析与入侵检测](https://www.ddosi.org/cobaltstrike/) 
+[红蓝对抗之Windows内网渗透 ](https://mp.weixin.qq.com/s/OGiDm3IHBP3_g0AOIHGCKA) 
+ 
 # 最近常用&喜欢的一些GitHub项目或者博客
 
 ## Malware Analysis Series
